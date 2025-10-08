@@ -1,0 +1,41 @@
+$bg-light: #f7fafc;
+$bg-dark: #0f172a;
+$text-light: #0f172a;
+$text-dark: #e6eef8;
+$card-light: #ffffff;
+$card-dark: #0b1220;
+$accent: #2563eb;
+
+.app {
+  min-height: 100vh;
+  &.light {
+    background: $bg-light;
+    color: $text-light;
+    .container { color: $text-light; }
+    .header { background: white; color: $text-light; }
+    .btn { background: $accent; color: white; }
+  }
+  &.dark {
+    background: $bg-dark;
+    color: $text-dark;
+    .container { color: $text-dark; }
+    .header { background: #071029; color: $text-dark; }
+    .btn { background: lighten($accent,10%); color: $text-dark; }
+  }
+}
+
+.header {
+  display:flex; justify-content:space-between; align-items:center; padding:18px 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  h1{ margin:0; font-size:1.4rem; }
+  .controls{ display:flex; gap:8px; align-items:center; }
+}
+
+.container { max-width:900px; margin:24px auto; padding:0 16px; }
+
+.footer-bar { margin-top:12px; display:flex; justify-content:space-between; align-items:center; padding:10px; color: #6b7280; }
+
+.btn { padding:8px 12px; border-radius:6px; border:none; cursor:pointer; }
+.danger { background:#ef4444; color:white; }
+.theme-btn { background:#e5e7eb; color:#111; }
+
+.input { width:100%; padding:8px; border-radius:6px; border:1px solid #e5e7eb; }
